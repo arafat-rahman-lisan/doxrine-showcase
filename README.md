@@ -7,18 +7,18 @@
 
 **Carry better. Leave less behind.**
 
-A full-stack digital platform combining sustainable export commerce, intelligent business discovery, automated lead generation and centralized business operations.
+A full-stack digital business ecosystem combining export commerce, intelligent business discovery, automated lead generation and centralized business operations.
 
 <br>
 
 [![VISIT LIVE WEBSITE](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-DOXRINE.COM-214D38?style=for-the-badge&logo=googlechrome&logoColor=white)](https://doxrine.com/)
 
-**[www.doxrine.com](https://doxrine.com/)**
+**[DOXRINE.COM](https://doxrine.com/)**
 
 <br>
 
 ![PHP](https://img.shields.io/badge/PHP-Backend-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Discovery_Engine-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Intelligence_Engine-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-Geospatial_Data-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
@@ -43,7 +43,7 @@ A full-stack digital platform combining sustainable export commerce, intelligent
   <img src="screenshots/01-home.png" alt="DOXRINE Live Website" width="100%" />
 </a>
 
-<sub>Click the preview to explore the live platform.</sub>
+<sub>Click the preview to experience the live website.</sub>
 
 </div>
 
@@ -51,30 +51,30 @@ A full-stack digital platform combining sustainable export commerce, intelligent
 
 ## Project Overview
 
-DOXRINE is a full-stack B2B export commerce platform designed around Bangladesh-made jute products and international wholesale business operations.
+DOXRINE is a full-stack B2B export commerce and business intelligence platform designed around Bangladesh-made jute products and international wholesale business operations.
 
-Beyond a traditional product catalogue, the platform integrates an intelligent business discovery engine, automated market research, dynamic wholesale pricing, customer communication and internal team collaboration.
+Rather than developing a conventional product catalogue, the project integrates automated market research, dynamic wholesale pricing, customer communication, intelligent web crawling and internal business management into a single connected ecosystem.
 
-The objective was not simply to build a website, but to develop a connected digital business ecosystem.
+The primary objective was to solve real-world business problems through software engineering and intelligent automation.
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>Export Commerce</h3>
+      <h3>🌍 Export Commerce</h3>
       Interactive product discovery, wholesale pricing, shipping preferences and structured quotation workflows.
     </td>
     <td width="50%" valign="top">
-      <h3>Business Intelligence</h3>
-      Automated geographic business discovery, website resolution and public business contact enrichment.
+      <h3>🧠 Business Intelligence</h3>
+      Automated geographical business discovery, website resolution and business contact enrichment.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Business Operations</h3>
+      <h3>⚙️ Business Operations</h3>
       Centralized administration, dynamic content management, employee permissions and enquiry management.
     </td>
     <td width="50%" valign="top">
-      <h3>Communication</h3>
+      <h3>💬 Communication</h3>
       Custom customer support messaging, internal team collaboration and email notifications.
     </td>
   </tr>
@@ -88,87 +88,64 @@ The objective was not simply to build a website, but to develop a connected digi
 
 ### DOXRINE Business Finder
 
-**One city name. An automated business discovery pipeline.**
+**Find businesses. Discover websites. Extract contacts. Build the lead sheet.**
 
-![Geospatial Discovery](https://img.shields.io/badge/Geospatial-Discovery-214D38?style=flat-square)
-![Intelligent Search](https://img.shields.io/badge/Intelligent-Website_Matching-214D38?style=flat-square)
-![Concurrent Processing](https://img.shields.io/badge/Concurrent-Processing-214D38?style=flat-square)
-![Smart Crawling](https://img.shields.io/badge/Smart-Web_Crawling-214D38?style=flat-square)
+One city name initiates an automated market discovery and contact enrichment pipeline.
+
+<br>
+
+![Discovery](https://img.shields.io/badge/Geospatial-Discovery-214D38?style=for-the-badge)
+![Search](https://img.shields.io/badge/Intelligent-Search-214D38?style=for-the-badge)
+![Crawling](https://img.shields.io/badge/Smart-Crawling-214D38?style=for-the-badge)
 
 </div>
 
 ### The Problem
 
-For an export-oriented business, identifying potential international buyers is a critical but time-consuming process.
+For an export-oriented business, identifying potential international buyers is one of the most important but time-consuming operations.
 
-Finding businesses manually requires searching individual companies, locating their official websites, visiting multiple pages, collecting contact information and organizing everything into a usable spreadsheet.
+Consider the process of discovering potential buyers in Berlin, London or Amsterdam.
 
-This becomes increasingly inefficient when working with hundreds or thousands of businesses across different cities.
+A traditional manual workflow requires:
+
+- Searching for businesses individually.
+- Identifying their official websites.
+- Visiting multiple website pages.
+- Finding publicly available email addresses and phone numbers.
+- Organizing collected information into spreadsheets.
+- Removing duplicate and irrelevant records.
+
+When scaled to hundreds or thousands of businesses, this becomes inefficient and difficult to maintain.
 
 ### The Solution
 
-I developed a dedicated Python-based business intelligence engine that transforms a geographical location into a structured business lead sheet.
+I developed a dedicated Python-based business discovery and contact enrichment engine integrated directly into DOXRINE's administrative workspace.
 
-Instead of depending entirely on manual research or expensive third-party lead databases, the engine combines open geographic data, intelligent website matching, targeted web crawling and concurrent data processing.
+The system combines open geographical data, intelligent website matching, targeted web crawling, concurrent processing and persistent data storage.
+
+Instead of manually searching for every business, an authorized user can enter a city name and initiate the discovery workflow.
 
 <div align="center">
 
-<table>
+<table width="100%">
   <tr>
     <td align="center">
-      <img src="screenshots/11-business-finder.jpg" alt="DOXRINE Business Intelligence Dashboard" width="85%" />
+      <img src="screenshots/11-business-finder.jpg" alt="DOXRINE Business Finder Dashboard" width="100%" />
       <br>
-      <b>Business Finder & Collaborative Lead Management</b>
+      <b>DOXRINE Business Intelligence Dashboard</b>
       <br>
-      <sub>Internal market discovery and business contact enrichment workspace</sub>
+      <sub>Automated business discovery, contact enrichment and collaborative lead management.</sub>
     </td>
   </tr>
 </table>
 
 </div>
 
-### Discovery Pipeline
-
-```mermaid
-flowchart TD
-    A[Enter City Name] --> B[Nominatim Geocoding]
-    B --> C[Resolve Geographic Boundary]
-    C --> D[Overpass API]
-    D --> E[Discover Mapped Businesses]
-    E --> F[(SQLite Storage)]
-    F --> G{Website Available?}
-    G -->|Yes| H[Targeted Contact Crawling]
-    G -->|No| I[Search-Based Website Discovery]
-    I --> J[Candidate Scoring and Verification]
-    J --> H
-    H --> K[Email and Phone Extraction]
-    K --> L[Contact Ranking and Normalization]
-    L --> M[Deduplication and Data Merging]
-    M --> N[Shared Business Lead Sheet]
-    N --> O[XLSX Export]
-```
-
-### Data Enrichment
-
-The pipeline collects and organizes available business information into a structured format.
-
-| Field | Purpose |
-| :--- | :--- |
-| City | Target market identification |
-| Business Name | Company or establishment identification |
-| Category | Business classification |
-| Website | Candidate official business domain |
-| Email | Publicly listed business email |
-| Phone | Available business contact number |
-| Crawl Status | Contact enrichment progress |
-
-The resulting records can be reviewed, edited, filtered and exported through a shared spreadsheet-style workspace.
-
-### Recorded Dataset Snapshot
+### Recorded Workspace Snapshot
 
 <div align="center">
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%" align="center">
       <h1>1,351</h1>
@@ -185,96 +162,184 @@ The resulting records can be reviewed, edited, filtered and exported through a s
   </tr>
 </table>
 
-<sub>Recorded workspace snapshot shown in the project demonstration. These figures are not accuracy benchmarks or guaranteed discovery results.</sub>
+<sub>Recorded figures from the demonstrated workspace, not independently validated accuracy or performance benchmarks.</sub>
 
 </div>
+
+### Business Discovery Pipeline
+
+```mermaid
+flowchart TD
+    A[Enter City Name] --> B[Nominatim Geocoding]
+    B --> C[Resolve Geographic Boundary]
+    C --> D[Overpass API]
+    D --> E[Discover Mapped Businesses]
+    E --> F[(SQLite Storage)]
+
+    F --> G{Website Available?}
+
+    G -->|Yes| H[Targeted Web Crawling]
+    G -->|No| I[Search-Based Website Discovery]
+
+    I --> J[Candidate Scoring]
+    J --> K[Website Verification]
+    K --> H
+
+    H --> L[Email and Phone Extraction]
+    L --> M[Contact Ranking]
+    M --> N[Normalization and Deduplication]
+    N --> O[Shared Business Lead Sheet]
+    O --> P[XLSX Export]
+```
+
+### Collected Information
+
+| Data Field | Description |
+| :--- | :--- |
+| City | Target geographical market |
+| Business Name | Identified company or establishment |
+| Category | Business classification |
+| Website | Candidate official business domain |
+| Email | Publicly available business email address |
+| Phone | Available business contact number |
+| Enrichment Status | Current discovery and processing status |
+
+The discovered records are organized into a shared spreadsheet-style workspace, allowing authorized staff to review, modify, search and export business leads.
 
 ---
 
 ## 02 · Engineering Challenges
 
-Building the Business Finder introduced several engineering challenges involving external APIs, incomplete data, website ambiguity, crawling efficiency and concurrent processing.
+The Business Finder was not simply a web scraping project.
+
+It required solving multiple interconnected engineering problems involving geographic data retrieval, search relevance, network limitations, processing efficiency, persistent storage and inter-service communication.
+
+---
 
 ### Challenge 01 — Discovering Businesses at City Scale
 
-**Problem:** Manually searching for businesses across an entire city is neither efficient nor scalable.
+**Problem**
 
-**Implementation:**
+How can thousands of businesses be discovered within a geographical region without manually searching for them one by one?
 
-- Nominatim converts city names into geographic boundaries.
-- OpenStreetMap provides publicly mapped business information.
-- Overpass API retrieves businesses within the selected geographical area.
-- Bounding-box queries provide an alternative when administrative-area queries fail.
+**Solution**
+
+A geographical discovery pipeline was implemented using:
+
+- OpenStreetMap as the geographic data source.
+- Nominatim for city-name geocoding.
+- Overpass API for geographically constrained business queries.
+- Administrative boundaries for targeted discovery.
+- Bounding-box queries as an alternative discovery strategy.
 
 ```mermaid
 flowchart LR
     A[City Name] --> B[Nominatim]
-    B --> C[Geographic Area]
-    C --> D[Overpass Query]
+    B --> C[Geographic Boundary]
+    C --> D[Overpass API]
     D --> E[Business Records]
-    D -->|Failure| F[Bounding Box Fallback]
+    D -->|Query Failure| F[Bounding Box Fallback]
     F --> E
 ```
 
-This creates a repeatable geographical business discovery workflow without requiring individual company searches.
+This enables repeatable market discovery using a single geographical input.
 
 ---
 
-### Challenge 02 — Finding the Correct Official Website
+### Challenge 02 — Identifying the Correct Business Website
 
-**Problem:** Many mapped businesses do not contain website information. A normal web search can return directories, social media profiles or unrelated companies with similar names.
+**Problem**
 
-**Implementation:**
+Many geographically discovered businesses do not provide website information.
 
-A heuristic website resolution system was developed using multiple relevance signals:
+A simple search can return social media profiles, directories, unrelated businesses or companies with similar names.
 
-- Business name similarity
-- Domain-name matching
-- Geographic relevance
-- Search result titles and descriptions
-- Business name verification against candidate websites
-- Filtering unsuitable website categories
-- Minimum relevance-score acceptance
+Selecting the first result is not a reliable solution.
 
-Python's `SequenceMatcher` contributes to the similarity evaluation.
+**Solution**
+
+An intelligent heuristic website resolution system was implemented.
+
+The system evaluates website candidates using multiple relevance signals.
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Candidate Discovery</h3>
+      Business-name search<br>
+      City-based search queries<br>
+      DDGS search results<br>
+      Candidate domain extraction
+    </td>
+    <td width="50%" valign="top">
+      <h3>Relevance Evaluation</h3>
+      Business-name similarity<br>
+      Domain-name matching<br>
+      Geographic relevance<br>
+      Search title and description matching
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Candidate Filtering</h3>
+      Unsuitable domain filtering<br>
+      Directory exclusion<br>
+      Social platform filtering<br>
+      Duplicate candidate removal
+    </td>
+    <td width="50%" valign="top">
+      <h3>Website Verification</h3>
+      Candidate website inspection<br>
+      Business identity matching<br>
+      Minimum relevance thresholds<br>
+      Unresolved-result handling
+    </td>
+  </tr>
+</table>
+
+Python's `SequenceMatcher` contributes to the similarity-based evaluation.
 
 ```mermaid
 flowchart LR
-    A[Business Name and City] --> B[Search Candidates]
+    A[Business Name and City] --> B[Search Results]
     B --> C[Domain Filtering]
     C --> D[Similarity Scoring]
-    D --> E[Candidate Website Verification]
-    E --> F{Acceptable Score?}
+    D --> E[Website Inspection]
+    E --> F{Acceptable Relevance?}
     F -->|Yes| G[Selected Website]
-    F -->|No| H[Unresolved Website]
+    F -->|No| H[Unresolved Result]
 ```
 
-Instead of blindly selecting the first search result, the engine evaluates multiple candidates before accepting a potential business website.
+The goal is to select a relevant business website rather than blindly accepting arbitrary search results.
 
 ---
 
-### Challenge 03 — Avoiding Unnecessary Website Crawling
+### Challenge 03 — Intelligent Crawling Instead of Crawling Everything
 
-**Problem:** Crawling an entire website just to find an email address or phone number creates unnecessary network requests, processing delays and resource consumption.
+**Problem**
 
-**Implementation:**
+Is crawling an entire website really necessary just to find an email address or phone number?
 
-Two configurable contact discovery modes were introduced.
+A complete crawl creates unnecessary network requests, longer execution times and increased processing overhead.
 
-<table>
+**Solution**
+
+A priority-based contact discovery strategy was implemented with two configurable crawling modes.
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>Smart Fast Mode</h3>
+      <h3>⚡ Smart Fast Mode</h3>
       <ul>
         <li>Homepage inspection</li>
         <li>Prioritized contact-related pages</li>
         <li>Configurable page limits</li>
-        <li>Early termination when both contact types are found</li>
-        <li>Reduced unnecessary requests</li>
+        <li>Early termination when contact requirements are satisfied</li>
+        <li>Reduced unnecessary network requests</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>Deep Scan Mode</h3>
+      <h3>🔍 Deep Scan Mode</h3>
       <ul>
         <li>Bounded internal link traversal</li>
         <li>XML sitemap discovery</li>
@@ -286,95 +351,163 @@ Two configurable contact discovery modes were introduced.
   </tr>
 </table>
 
-The crawler uses Requests, BeautifulSoup and regular expressions to identify publicly available contact information.
+```mermaid
+flowchart TD
+    A[Business Website] --> B[Inspect Homepage]
+    B --> C[Extract Available Contacts]
+    C --> D{Required Contacts Found?}
+    D -->|Yes| E[Save Results]
+    D -->|No| F[Identify Relevant Internal Links]
+    F --> G[Prioritize Contact Pages]
+    G --> H[Bounded Page Crawling]
+    H --> I[Extract and Rank Contacts]
+    I --> E
+```
+
+The implementation uses Requests, BeautifulSoup and regular expressions for contact extraction.
 
 Additional ranking logic prioritizes relevant business email addresses, including addresses associated with the candidate website's domain.
 
+The objective is not simply to crawl more pages, but to identify useful pages first.
+
 ---
 
-### Challenge 04 — Parallel Processing Without Overloading Services
+### Challenge 04 — Concurrent Processing
 
-**Problem:** Processing every business sequentially introduces unnecessary delays. However, unrestricted parallel requests can overload external services.
+**Problem**
 
-**Implementation:**
+Processing every business sequentially introduces substantial waiting time.
 
-Python's `ThreadPoolExecutor` was used to introduce controlled concurrency.
+However, unrestricted parallel processing can overload external search services and websites.
 
-The pipeline separates businesses into two processing groups.
+**Solution**
+
+A controlled concurrent processing strategy was developed using Python's `ThreadPoolExecutor`.
+
+Businesses are separated into different processing groups depending on the availability of their website.
 
 ```mermaid
 flowchart TD
     A[Business Batch] --> B{Website Available?}
+
     B -->|Yes| C[Known Website Queue]
     B -->|No| D[Website Discovery Queue]
+
     C --> E[Concurrent Contact Crawling]
-    D --> F[Limited Search Workers]
-    F --> G[Resolve and Crawl]
-    E --> H[Merge Results]
-    G --> H
-    H --> I[Update SQLite]
+    D --> F[Restricted Search Workers]
+    F --> G[Resolve Website]
+    G --> H[Contact Crawling]
+
+    E --> I[Merge Results]
+    H --> I
+
+    I --> J[(SQLite Storage)]
 ```
 
-| Processing Group | Implemented Strategy |
+| Processing Group | Strategy |
 | :--- | :--- |
-| Known websites | Concurrent contact crawling |
-| Missing websites | Restricted concurrent website search |
-| Previously enriched records | Skip redundant processing |
-| Failed requests | Preserve existing information and record failure status |
+| Known Websites | Concurrent contact enrichment |
+| Missing Websites | Restricted concurrent search |
+| Previously Enriched Records | Avoid redundant processing |
+| Failed Requests | Preserve existing information |
+| Completed Records | Persistent storage and status updates |
 
-The enrichment pipeline supports configurable concurrency, capped at 16 workers, while missing-website searches use up to three concurrent workers.
+The enrichment pipeline supports configurable concurrency capped at 16 workers, while missing-website searches use up to three concurrent workers.
 
-This balances throughput with external-service constraints.
-
----
-
-### Challenge 05 — Handling API Failures and Rate Limits
-
-External geographic and search services can become temporarily unavailable, overloaded or rate-limited.
-
-The engine implements:
-
-- HTTP request retry mechanisms
-- Retry-After header handling
-- Endpoint cooldown management
-- Alternative Overpass endpoints
-- Geographic bounding-box fallback
-- Request timeouts
-- Individual record-level error handling
-
-Rather than terminating an entire batch when one business fails, the enrichment pipeline preserves existing information and records the processing status.
+This separates network-intensive website discovery from comparatively direct contact crawling.
 
 ---
 
-### Challenge 06 — Maintaining Structured and Persistent Data
+### Challenge 05 — API Failures and Rate Limits
 
-Discovering information is only useful when the results can be organized, updated and reused.
+**Problem**
 
-The engine uses SQLite to persist discovered businesses and enrichment states.
+External APIs and search services are not always available.
 
-Key engineering decisions include:
+Common challenges include:
 
-- Composite identifiers for geographic business records
-- SQLite Write-Ahead Logging (WAL)
-- Normalized business information
-- Duplicate email and phone prevention
-- Existing-contact merging
-- Persistent enrichment status
-- Shared lead-sheet synchronization
+- API timeouts.
+- Overloaded endpoints.
+- Temporary connection failures.
+- Rate limits.
+- Incomplete geographical responses.
 
-The PHP workspace provides a spreadsheet-style interface where authorized staff can manage records, add information and export business leads as XLSX documents.
+**Solution**
+
+Fault-tolerant processing mechanisms were implemented:
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Retry Mechanisms</h3>
+      HTTP retries, request timeouts and Retry-After handling.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Endpoint Fallback</h3>
+      Alternative Overpass endpoints and cooldown management.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Geographic Fallback</h3>
+      Bounding-box queries when administrative-area queries fail.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Record-Level Recovery</h3>
+      Individual failures are recorded without unnecessarily discarding an entire processing batch.
+    </td>
+  </tr>
+</table>
+
+The architecture is designed to continue useful processing where possible, even when external services temporarily fail.
 
 ---
 
-### Challenge 07 — Connecting PHP with a Python Processing Engine
+### Challenge 06 — Persistent Data and Deduplication
 
-**Problem:** Geographic discovery and website crawling can be long-running operations that should not block normal website navigation.
+Discovering businesses is only the first stage.
 
-**Implementation:**
+The collected information must remain available for subsequent processing, correction, enrichment and export.
 
-Instead of placing the complete discovery pipeline inside PHP, a separate Python HTTP service was developed.
+SQLite was selected for the independent Business Finder engine.
 
-The website communicates with the engine using job-based API requests.
+Implemented mechanisms include:
+
+- Composite identifiers for geographical business records.
+- SQLite Write-Ahead Logging.
+- Normalized business information.
+- Duplicate email and phone prevention.
+- Merging newly discovered contacts with existing records.
+- Persistent enrichment status.
+- Shared lead-sheet synchronization.
+
+The administrative workspace includes an editable spreadsheet-style lead sheet with search, row management, saving and XLSX export.
+
+```mermaid
+flowchart LR
+    A[Discovered Records] --> B[Normalization]
+    B --> C[Duplicate Detection]
+    C --> D[Merge Existing Information]
+    D --> E[(SQLite)]
+    E --> F[Shared Lead Sheet]
+    F --> G[XLSX Export]
+```
+
+---
+
+### Challenge 07 — Integrating PHP and Python
+
+**Problem**
+
+Geographical discovery and website crawling are long-running tasks.
+
+Executing the entire processing pipeline within a normal PHP page request could interfere with the responsiveness of the main commerce application.
+
+**Solution**
+
+A separate Python HTTP service was developed to handle the Business Finder's data-intensive operations.
+
+The PHP application communicates with the engine through job-based API requests.
 
 ```mermaid
 sequenceDiagram
@@ -388,21 +521,23 @@ sequenceDiagram
     P->>F: Create Discovery Job
     F-->>P: Return Job ID
     F->>W: Start Processing
-    W->>D: Store Results
+    W->>D: Store Discovered Records
+
     loop Progress Polling
         U->>P: Request Progress
         P->>F: Check Job Status
-        F-->>P: Progress and Status
+        F-->>P: Return Progress
         P-->>U: Update Interface
     end
+
     W-->>F: Processing Complete
     F-->>P: Discovery Results
     P-->>U: Display Business Records
 ```
 
-This architecture separates the data-intensive discovery workflow from the main commerce application.
+This architecture separates the commerce application from the long-running business discovery workflow.
 
-> The Business Finder combines intelligent automation, heuristic ranking, search and deterministic data processing. It does not depend on a trained machine-learning model or an LLM API.
+> The Business Finder implements intelligent search automation, heuristic decision-making, similarity scoring and deterministic processing. It does not rely on a trained machine-learning model or an external LLM API.
 
 ---
 
@@ -412,13 +547,13 @@ This architecture separates the data-intensive discovery workflow from the main 
 
 ### Public Export Storefront
 
-A product-focused experience designed for international wholesale buyers.
+A modern digital commerce experience designed around international wholesale buyers.
 
-[![EXPLORE STOREFRONT](https://img.shields.io/badge/Explore_Storefront-DOXRINE.COM-214D38?style=for-the-badge)](https://doxrine.com/)
+[![EXPLORE STOREFRONT](https://img.shields.io/badge/EXPLORE_STOREFRONT-DOXRINE.COM-214D38?style=for-the-badge&logo=googlechrome&logoColor=white)](https://doxrine.com/)
 
 </div>
 
-### Product Discovery
+### 01 — Homepage & Product Experience
 
 <table width="100%">
   <tr>
@@ -427,9 +562,9 @@ A product-focused experience designed for international wholesale buyers.
         <img src="screenshots/01-home.png" alt="DOXRINE Homepage" width="100%" />
       </a>
       <br>
-      <b>Interactive Homepage & Product Showcase</b>
+      <b>Interactive Homepage</b>
       <br>
-      <sub>Modern typography, immersive product carousel and nature-inspired design.</sub>
+      <sub>Modern typography, immersive product carousel and nature-inspired visual design.</sub>
     </td>
   </tr>
   <tr>
@@ -438,7 +573,7 @@ A product-focused experience designed for international wholesale buyers.
       <br>
       <b>Product Collection</b>
       <br>
-      <sub>Curated jute product presentation.</sub>
+      <sub>Curated presentation of sustainable jute products.</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="screenshots/04-catalog.png" alt="Product Catalogue" width="100%" />
@@ -452,48 +587,51 @@ A product-focused experience designed for international wholesale buyers.
 
 ---
 
-### Dynamic Wholesale Pricing Engine
+### 02 — Dynamic Wholesale Pricing Engine
 
-Traditional fixed-price shopping systems are not always suitable for international wholesale operations.
+Conventional fixed-price shopping systems are not always suitable for international wholesale business.
 
-DOXRINE incorporates an interactive estimation engine that considers product size, quantity, shipping method and predefined volume-based pricing tiers.
+DOXRINE introduces a dynamic estimation system that considers product size, order quantity, shipping preferences and predefined pricing tiers.
 
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="screenshots/03-quick-estimate.png" alt="Quick Wholesale Estimator" width="100%" />
+      <img src="screenshots/03-quick-estimate.png" alt="Quick Wholesale Price Estimator" width="100%" />
       <br>
       <b>Quick Price Estimator</b>
       <br>
-      <sub>Quantity selection and instant volume-based estimates.</sub>
+      <sub>Instant quantity-based wholesale price estimation.</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="screenshots/05-pricing.png" alt="Advanced Wholesale Pricing" width="100%" />
+      <img src="screenshots/05-pricing.png" alt="Advanced Pricing Workspace" width="100%" />
       <br>
       <b>Advanced Pricing Workspace</b>
       <br>
-      <sub>Air and sea shipping selection with dynamic pricing.</sub>
+      <sub>Dynamic pricing with air and sea shipping selection.</sub>
     </td>
   </tr>
 </table>
 
+### Pricing Logic
+
 ```mermaid
-flowchart LR
+flowchart TD
     A[Product Size] --> D[Pricing Engine]
     B[Order Quantity] --> D
-    C[Shipping Route] --> D
-    D --> E[MOQ Validation]
+    C[Shipping Method] --> D
+
+    D --> E[Minimum Order Validation]
     E --> F[Volume Tier Matching]
-    F --> G[Unit Price]
-    G --> H[Estimated Order Total]
+    F --> G[Calculate Unit Price]
+    G --> H[Calculate Estimated Total]
     H --> I[Quotation Workflow]
 ```
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>Dynamic Price Calculation</h3>
-      Automatic unit-price selection according to quantity and configured pricing tiers.
+      <h3>Volume-Based Pricing</h3>
+      Automatically selects the applicable configured unit-price tier according to order quantity.
     </td>
     <td width="50%" valign="top">
       <h3>Shipping-Based Rules</h3>
@@ -502,12 +640,12 @@ flowchart LR
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Volume Discount Guidance</h3>
-      Buyers can identify the next quantity threshold and corresponding unit price.
+      <h3>Discount Guidance</h3>
+      Displays the next quantity threshold and corresponding unit-price reduction.
     </td>
     <td width="50%" valign="top">
       <h3>Instant Estimation</h3>
-      Interactive quantity controls provide immediate indicative product-cost estimates.
+      Interactive sliders and quantity controls provide immediate indicative product-cost estimates.
     </td>
   </tr>
 </table>
@@ -516,38 +654,41 @@ Freight, duties and packaging may be quoted separately.
 
 ---
 
-### Authentication & Customer Support
+### 03 — Authentication & Customer Communication
 
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="screenshots/06-authentication.png" alt="Authentication Interface" width="100%" />
+      <img src="screenshots/06-authentication.png" alt="Customer Authentication" width="100%" />
       <br>
       <b>Authentication Experience</b>
       <br>
-      <sub>Account access with Google sign-in integration.</sub>
+      <sub>Account registration, login and Google OAuth integration.</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="screenshots/07-customer-chat.png" alt="Live Customer Chat" width="100%" />
+      <img src="screenshots/07-customer-chat.png" alt="Customer Live Chat" width="100%" />
       <br>
-      <b>Custom Live Chat</b>
+      <b>Custom Customer Support Chat</b>
       <br>
-      <sub>Direct communication between customers and business staff.</sub>
+      <sub>Direct customer-to-staff communication.</sub>
     </td>
   </tr>
 </table>
 
-The customer interface includes:
+### Customer Features
 
-- Interactive product galleries
-- Product search and filtering
-- Wholesale quotation requests
-- Dynamic volume-based pricing
-- Account registration and authentication
-- Google OAuth integration
-- Customer-to-staff messaging
-- Online and offline support indicators
-- Responsive layouts and adaptive interfaces
+- Responsive and adaptive user interface.
+- Interactive product carousel.
+- Product search and category filtering.
+- Price-range filtering and sorting.
+- Dynamic wholesale pricing.
+- Air and sea shipping preferences.
+- Minimum order quantity validation.
+- Structured quotation requests.
+- Customer account management.
+- Google OAuth authentication.
+- Integrated customer support messaging.
+- Online and offline support indicators.
 
 ---
 
@@ -557,11 +698,11 @@ The customer interface includes:
 
 ### Website Control Centre
 
-A centralized operational environment for managing the platform without directly modifying application source code.
+A centralized operational workspace for managing business activities, website content, employees, customer enquiries and automated market research.
 
 </div>
 
-### Dynamic Content Management
+### 01 — Dynamic Content Management
 
 <table width="100%">
   <tr>
@@ -570,12 +711,16 @@ A centralized operational environment for managing the platform without directly
       <br>
       <b>Homepage Content Management System</b>
       <br>
-      <sub>Manage showcase images, website content and branding directly from the administrative interface.</sub>
+      <sub>Manage website visuals and product showcase images without modifying source code.</sub>
     </td>
   </tr>
 </table>
 
-### Business Communication
+The content management system allows authorized staff to update homepage elements, product sections, branding and showcase images through the administrative interface.
+
+---
+
+### 02 — Internal & Customer Communication
 
 <table width="100%">
   <tr>
@@ -584,10 +729,10 @@ A centralized operational environment for managing the platform without directly
       <br>
       <b>Internal Team Communication</b>
       <br>
-      <sub>Staff messaging, notifications and file attachments.</sub>
+      <sub>Staff messaging, notifications and file sharing.</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="screenshots/10-admin-customer-chat.png" alt="Customer Support Inbox" width="100%" />
+      <img src="screenshots/10-admin-customer-chat.png" alt="Admin Customer Support Inbox" width="100%" />
       <br>
       <b>Customer Support Inbox</b>
       <br>
@@ -596,26 +741,75 @@ A centralized operational environment for managing the platform without directly
   </tr>
 </table>
 
-### Administrative Modules
+### Custom Dual Communication System
+
+Instead of relying entirely on third-party messaging services, two independent communication workflows were developed within the platform.
+
+```mermaid
+flowchart TD
+    A[DOXRINE Communication] --> B[Customer Support]
+    A --> C[Internal Staff Communication]
+
+    B --> D[Public Chat Widget]
+    D --> E[Customer Conversations]
+    E --> F[Admin Support Inbox]
+
+    C --> G[Employee Workspace]
+    G --> H[Team Messaging]
+    H --> I[Notifications]
+    H --> J[File Attachments]
+```
+
+| Customer Communication | Internal Communication |
+| :--- | :--- |
+| Customer-to-staff messaging | Staff-to-staff messaging |
+| Online/offline indicators | Internal notifications |
+| Conversation management | Shared communication workspace |
+| Periodic message synchronization | File and document attachments |
+| Centralized support inbox | Permission-based access |
+
+---
+
+### 03 — Business Finder & Lead Management
+
+<table width="100%">
+  <tr>
+    <td align="center">
+      <img src="screenshots/11-business-finder.jpg" alt="Business Finder Admin Workspace" width="100%" />
+      <br>
+      <b>Business Intelligence & Lead Management Workspace</b>
+      <br>
+      <sub>City-based business discovery, configurable enrichment and collaborative lead sheets.</sub>
+    </td>
+  </tr>
+</table>
+
+The Business Finder provides authorized staff with a dedicated market discovery environment integrated into the main administration system.
+
+It connects the independent Python processing engine with the PHP business management application.
+
+---
+
+### 04 — Administrative Modules
 
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <h3>Content</h3>
+      <h3>🎨 Content</h3>
       Homepage CMS<br>
       Product sections<br>
       Showcase images<br>
       Branding
     </td>
     <td width="33%" valign="top">
-      <h3>Commerce</h3>
+      <h3>📦 Commerce</h3>
       Product management<br>
       Pricing configuration<br>
       Order management<br>
       Enquiries
     </td>
     <td width="33%" valign="top">
-      <h3>Communication</h3>
+      <h3>💬 Communication</h3>
       Customer support<br>
       Internal team chat<br>
       Notifications<br>
@@ -624,62 +818,33 @@ A centralized operational environment for managing the platform without directly
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3>Intelligence</h3>
+      <h3>🧠 Intelligence</h3>
       Business discovery<br>
       Website resolution<br>
       Contact enrichment<br>
       Lead management
     </td>
     <td width="33%" valign="top">
-      <h3>Team Management</h3>
+      <h3>👥 Team Management</h3>
       Employee accounts<br>
       Member management<br>
       Role-based permissions<br>
       Access management
     </td>
     <td width="33%" valign="top">
-      <h3>Documents</h3>
+      <h3>📄 Documents</h3>
       Business lead sheets<br>
       XLSX export<br>
-      Order PDF documents<br>
-      Administrative reports
+      PDF documents
     </td>
   </tr>
 </table>
 
 ---
 
-### Custom Dual Communication System
-
-Rather than relying entirely on external messaging platforms, two separate communication workflows were developed.
-
-```mermaid
-flowchart TD
-    A[Communication System] --> B[Customer Support]
-    A --> C[Internal Staff Communication]
-    B --> D[Public Chat Widget]
-    D --> E[Customer Conversations]
-    E --> F[Admin Support Inbox]
-    C --> G[Employee Workspace]
-    G --> H[Team Messaging]
-    H --> I[Notifications and Attachments]
-```
-
-| Customer Communication | Internal Communication |
-| :--- | :--- |
-| Customer-to-staff messaging | Staff-to-staff messaging |
-| Online/offline status | Internal notifications |
-| Conversation management | Shared communication workspace |
-| Periodic message synchronization | File and document attachments |
-| Centralized support inbox | Permission-based access |
-
-Both systems are integrated into the application's operational workspace.
-
----
-
 ## 05 · System Architecture
 
-DOXRINE follows a modular, multi-service architecture that separates business operations from data-intensive discovery tasks.
+DOXRINE follows a modular, multi-service architecture that separates customer-facing commerce, administrative operations and computationally intensive discovery tasks.
 
 ```mermaid
 flowchart TD
@@ -701,11 +866,12 @@ flowchart TD
     I --> K
 
     J --> L[Python HTTP Service]
+
     L --> M[Geospatial Discovery]
     L --> N[Website Resolution]
     L --> O[Contact Crawling]
 
-    M --> P[OpenStreetMap / Overpass]
+    M --> P[OpenStreetMap and Overpass]
     N --> Q[Search Services]
     O --> R[Public Business Websites]
 
@@ -726,21 +892,22 @@ flowchart TD
 | Frontend | HTML5, CSS3, Vanilla JavaScript |
 | UI/UX | Glassmorphism, responsive layouts, interactive animations |
 | Main Backend | PHP |
-| Discovery Engine | Python |
+| Intelligence Engine | Python |
 | Application Architecture | Modular Core, Domain, Service and UI layers |
 | Main Persistence | JSON storage with write locking |
-| Finder Database | SQLite with WAL |
+| Business Finder Database | SQLite with WAL |
 | Geographic Data | OpenStreetMap |
 | Geocoding | Nominatim API |
 | Business Discovery | Overpass API |
 | Website Search | DDGS |
-| Relevance Matching | SequenceMatcher, heuristic scoring |
+| Intelligent Matching | SequenceMatcher, heuristic relevance scoring |
 | Web Crawling | Requests, BeautifulSoup4 |
 | Data Extraction | Regular expressions, HTML parsing |
-| Concurrency | ThreadPoolExecutor |
-| Inter-Service Communication | HTTP API, JSON, background jobs |
+| Parallel Processing | ThreadPoolExecutor |
+| API Communication | HTTP, JSON |
+| Processing Architecture | Job-based background processing |
 | Authentication | PHP sessions, Google OAuth 2.0 |
-| Email Notifications | Custom SMTP transport |
+| Email Notifications | Custom SMTP implementation |
 | Document Generation | Native PHP PDF and XLSX generation |
 | Version Control | Git & GitHub |
 
@@ -748,76 +915,86 @@ flowchart TD
 
 ## 06 · Authentication & Security
 
-The application includes security mechanisms across customer accounts, employee workspaces and administrative operations.
+Security and access-control mechanisms are integrated across customer accounts, employee workspaces and administrative operations.
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>Identity Management</h3>
-      Google OAuth integration, identity-token validation, password hashing and session-based authentication.
+      <h3>🔐 Identity Management</h3>
+      Password hashing, Google OAuth integration, identity-token validation and session-based authentication.
     </td>
     <td width="50%" valign="top">
-      <h3>Authorization</h3>
-      Separate administrator, employee and member roles with permission-based access.
+      <h3>🛡️ Access Control</h3>
+      Separate administrator, employee and member roles with permission-based authorization.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Request Protection</h3>
+      <h3>⚙️ Request Protection</h3>
       CSRF validation, authentication throttling and server-side input handling.
     </td>
     <td width="50%" valign="top">
-      <h3>Data Protection</h3>
+      <h3>📁 Data Protection</h3>
       Separation of private configuration, runtime data and authorized application resources.
     </td>
   </tr>
 </table>
 
-Google is the implemented social authentication provider. Other social login buttons shown in the interface are reserved UI placeholders.
+Google is the implemented social authentication provider. Facebook and X buttons shown in the interface are reserved UI placeholders.
 
 ---
 
-## 07 · Project Highlights
+## 07 · What Makes DOXRINE Different?
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>Intelligent Business Discovery</h3>
-      Geographic market research and automated business lead enrichment.
+      <h3>01 · Intelligent Market Discovery</h3>
+      Transforms geographical inputs into structured business records through open-data APIs and automated discovery.
     </td>
     <td width="50%" valign="top">
-      <h3>Smart Web Crawling</h3>
-      Prioritized contact discovery without indiscriminately crawling complete websites.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Multi-Service Architecture</h3>
-      PHP commerce application integrated with an independent Python processing engine.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Dynamic Wholesale Pricing</h3>
-      Quantity-sensitive product estimates and shipping-based pricing rules.
+      <h3>02 · Smart Website Resolution</h3>
+      Evaluates candidate websites using similarity scoring, geographical relevance and business identity matching.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Custom Communication</h3>
-      Independent customer support and internal staff collaboration systems.
+      <h3>03 · Priority-Based Crawling</h3>
+      Identifies relevant website pages instead of indiscriminately crawling entire domains.
     </td>
     <td width="50%" valign="top">
-      <h3>Operational Automation</h3>
-      Persistent lead management, document generation and spreadsheet export.
+      <h3>04 · Controlled Concurrency</h3>
+      Separates website discovery and contact extraction into different processing strategies.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Fault-Tolerant Processing</h3>
-      API retries, fallback strategies, controlled concurrency and record-level error handling.
+      <h3>05 · Multi-Service Architecture</h3>
+      Combines a PHP commerce platform with an independent Python business intelligence engine.
     </td>
     <td width="50%" valign="top">
-      <h3>Dynamic Administration</h3>
-      Centralized content, products, pricing, branding and team management.
+      <h3>06 · Dynamic Wholesale Pricing</h3>
+      Supports volume-based pricing tiers, shipping preferences and minimum order requirements.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>07 · Custom Communication</h3>
+      Provides independent customer support and internal staff communication systems.
+    </td>
+    <td width="50%" valign="top">
+      <h3>08 · Fault-Tolerant Processing</h3>
+      Implements API retries, fallback strategies, persistent records and record-level error handling.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>09 · Collaborative Business Operations</h3>
+      Integrates lead management, employee permissions, document generation and spreadsheet export.
+    </td>
+    <td width="50%" valign="top">
+      <h3>10 · Dynamic Administration</h3>
+      Allows business staff to manage website content, products, pricing and branding without changing application code.
     </td>
   </tr>
 </table>
@@ -826,40 +1003,46 @@ Google is the implemented social authentication provider. Other social login but
 
 ## 08 · Engineering Philosophy
 
-This project was developed around practical business and engineering requirements:
+DOXRINE was developed with a problem-solving mindset.
 
-- Reduce repetitive manual business research through automation.
-- Avoid unnecessary network and computational overhead.
-- Use open data sources where practical.
-- Separate long-running processing from the commerce application.
-- Preserve existing information when external services fail.
-- Create reusable and maintainable business services.
-- Keep complex administrative workflows accessible through intuitive interfaces.
+The intention was not simply to implement features, but to understand the underlying business and technical challenges before selecting an implementation strategy.
 
-DOXRINE represents the intersection of full-stack development, business intelligence, geospatial data processing, web automation and digital commerce.
+| Engineering Objective | Implemented Approach |
+| :--- | :--- |
+| Reduce manual research | Automated geographical business discovery |
+| Improve website relevance | Heuristic candidate evaluation |
+| Reduce unnecessary requests | Targeted and bounded web crawling |
+| Improve processing throughput | Controlled concurrent execution |
+| Handle service interruptions | Retry and fallback mechanisms |
+| Preserve collected information | Persistent database storage |
+| Separate intensive workloads | Independent Python processing service |
+| Simplify business operations | Integrated administrative workspace |
+| Improve customer accessibility | Responsive visual interfaces |
+
+This project represents the intersection of full-stack development, geospatial data processing, intelligent automation, business intelligence and digital commerce.
 
 ---
 
-## 09 · Project Access & Limitations
+## 09 · Project Access & Confidentiality
 
-This repository is a public technical case study and visual showcase of the DOXRINE platform.
+This repository serves exclusively as a public visual showcase and technical case study.
 
-The application source code, internal business records, private configuration and administrative resources are maintained separately.
-
-The Business Finder is intended for authorized internal market research. Its results depend on geographic data coverage, external service availability and publicly accessible website information. Discovered contacts require verification and responsible use.
-
-The inspected payment implementation contains sandbox functionality and should not be interpreted as a completed live payment gateway integration.
-
-Administrative services and internal business intelligence tools are not publicly accessible.
+The complete application source code, internal configuration, administrative resources and business records are maintained separately.
 
 | Resource | Availability |
 | :--- | :--- |
-| Live Website | [doxrine.com](https://doxrine.com/) |
-| Technical Showcase | Public |
+| Live Website | [DOXRINE.COM](https://doxrine.com/) |
+| Technical Case Study | Public |
 | Application Source Code | Private |
 | Business Finder Engine | Restricted |
 | Administrative Workspace | Restricted |
 | Internal Business Records | Confidential |
+
+The Business Finder is intended for authorized internal market research. Its results depend on geographic data coverage, external API availability and publicly accessible website information.
+
+Discovered contacts require verification and responsible use in accordance with applicable privacy requirements and website access policies.
+
+The inspected payment implementation includes sandbox functionality and should not be interpreted as a completed live payment gateway.
 
 ---
 
@@ -869,11 +1052,7 @@ Administrative services and internal business intelligence tools are not publicl
 
 **Natural Jute. Modern Retail. Intelligent Business.**
 
-<a href="https://doxrine.com/">
-  <img src="screenshots/01-home.png" alt="Explore DOXRINE" width="85%" />
-</a>
-
-<br><br>
+<br>
 
 [![VISIT DOXRINE](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-DOXRINE.COM-214D38?style=for-the-badge&logo=googlechrome&logoColor=white)](https://doxrine.com/)
 
@@ -881,11 +1060,11 @@ Administrative services and internal business intelligence tools are not publicl
 
 **Designed. Engineered. Developed.**
 
-Full-Stack Development · Business Intelligence · Web Automation
+Full-Stack Development · Business Intelligence · Intelligent Automation
 
 Developed by **Arafat Rahman Lisan**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Arafat_Rahman_Lisan-181717?style=flat-square&logo=github)](https://github.com/arafat-rahman-lisan)
+[![GitHub](https://img.shields.io/badge/GitHub-Arafat_Rahman_Lisan-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arafat-rahman-lisan)
 
 © 2026 DOXRINE
 
