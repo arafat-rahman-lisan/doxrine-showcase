@@ -130,7 +130,7 @@ Instead of manually searching for every business, an authorized user can enter a
 <table width="100%">
   <tr>
     <td align="center">
-      <img src="screenshots/11-business-finder.jpg" alt="DOXRINE Business Finder Dashboard" width="100%" />
+      <img src="screenshots/Screenshot%202026-11-27%20010826.png" alt="DOXRINE Business Finder Dashboard" width="100%" />
       <br>
       <b>DOXRINE Business Intelligence Dashboard</b>
       <br>
@@ -775,7 +775,7 @@ flowchart TD
 <table width="100%">
   <tr>
     <td align="center">
-      <img src="screenshots/11-business-finder.jpg" alt="Business Finder Admin Workspace" width="100%" />
+      <img src="screenshots/Screenshot%202026-11-27%20010826.png" alt="Business Finder Admin Workspace" width="100%" />
       <br>
       <b>Business Intelligence & Lead Management Workspace</b>
       <br>
